@@ -2,12 +2,17 @@
 
 ### Every trace tells a story. Every file hides a secret.
 
-Welcome to **GDG Ghost Trail**, an interactive Capture The Flag (CTF) challenge designed to test your curiosity, logical thinking, and problem-solving skills.
+Welcome to **Ghost Trail**, an interactive Capture The Flag (CTF) challenge designed to test your curiosity, logical thinking, and problem-solving skills.
 
 Something unusual has happened. A digital trail has been left behind, and not everything is what it seems. Your mission is to investigate the clues, uncover what is hidden, and find the flag.
 
 **Think carefully. Explore thoroughly. Leave no trace unexplored.**
 
+Ghost Trail is a practice-based Capture The Flag (CTF) challenge developed as part of my learning journey as a Cloud Developer at GDG on Campus – VIT Pune.
+
+The project was created to explore how web-based CTF challenges are designed, developed, hosted, and made accessible to participants.
+
+Rather than being an actual problem statement or official competition challenge, this is a hands-on initiative to experiment with CTF concepts, web technologies, and cloud deployment.
 ---
 
 ## 🌐 Live Challenge
