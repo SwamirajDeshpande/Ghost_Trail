@@ -1,4 +1,4 @@
-# 👻 GDG Ghost Trail
+# 👻 Ghost Trail
 
 ### Every trace tells a story. Every file hides a secret.
 
