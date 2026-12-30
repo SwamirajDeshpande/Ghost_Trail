@@ -18,6 +18,8 @@ Rather than being an actual problem statement or official competition challenge,
 
 ## 🌐 Live Challenge
 
+The website is live and can be accessed by clicking the below link -> 
+
 **[Play GDG Ghost Trail](https://gdg-ghost-trail.onrender.com/)**
 
 ## 🎯 Objective
