@@ -12,7 +12,8 @@ Ghost Trail is a practice-based Capture The Flag (CTF) challenge developed as pa
 
 The project was created to explore how web-based CTF challenges are designed, developed, hosted, and made accessible to participants.
 
-Rather than being an actual problem statement or official competition challenge, this is a hands-on initiative to experiment with CTF concepts, web technologies, and cloud deployment.
+Rather than being an actual problem statement or official competition challenge, this is a hands-on initiative to experiment with CTF concepts, web technologies, and cloud deployment
+
 ---
 
 ## 🌐 Live Challenge
