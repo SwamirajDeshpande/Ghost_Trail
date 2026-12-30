@@ -76,7 +76,7 @@ No additional dependencies or build tools are required.
 ## 📁 Project Structure
 
 ```text
-Ghost_Instance/
+Ghost_Trail/
 │
 ├── index.html
 ├── style.css
