@@ -6,7 +6,7 @@ startBtn.addEventListener("click", showInstance);
 function showInstance() {
     document.querySelector(".hero").innerHTML = `
         <p class="tag">// INVESTIGATION INITIALIZED</p>
-        <h1>INSTANCE <span>FOUND</span></h1>
+        <h1>INSTANCE<span>FOUND</span></h1>
 
         <p class="subtitle">
             A terminated instance has left behind unexpected traces.
@@ -371,7 +371,7 @@ Required command:
 )
 
 Once recovered, return to the
-Ghost Instance terminal.
+Ghost Trail terminal.
 
         </div>
 
@@ -404,7 +404,7 @@ function showFinalTerminal() {
         </p>
 
         <div class="mission">
-            <h3>GHOST INSTANCE RECOVERY TERMINAL</h3>
+            <h3>GHOST TRAIL RECOVERY TERMINAL</h3>
             <p>Evidence: RECOVERED</p>
             <p>Encoding: BASE64</p>
             <p>Recovery Status: COMPLETE</p>
