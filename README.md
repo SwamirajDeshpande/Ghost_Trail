@@ -93,9 +93,11 @@ Don't rush. Pay attention to details, think outside the box, and remember:
 
 ## 👨‍💻 Credits
 
-Developed as a CTF challenge for **GDG on Campus – VIT Pune**.
+Developed by: Swamiraj Amod Deshpande
 
-Built with curiosity, creativity, and a passion for problem-solving.
+Role: Cloud Developer – GDG on Campus, VIT Pune
+
+Developed as a practice-based CTF challenge for **GDG on Campus – VIT Pune**.
 
 **Happy Hunting! 👻**
 
